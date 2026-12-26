@@ -1,0 +1,117 @@
+﻿=====================================================
+ AmongUs Very Better - LEIA-ME
+=====================================================
+
+O QUE O MOD FAZ
+- Troca a cor dos botões cianos e do fundo do menu principal
+- Muda a cor do fundo do chat e dos balões
+- Esconde a interface de outros mods
+- Escrever no chat falando no microfone
+- Mostra o FPS em verde no canto de cima
+
+As mudanças aparecem só para quem instalou o mod.
+
+PRECISA DE
+- Windows 64 bits
+- Among Us para PC (não funciona em celular nem em console)
+- A MESMA versão do jogo de quem criou o pacote (feito na v19.1s).
+  A versão aparece embaixo, no menu principal.
+
+=====================================================
+ PARTE 1 - PARA QUEM VAI COMPARTILHAR (faz uma vez)
+=====================================================
+(Quem só recebeu o mod pode pular para a PARTE 2.)
+
+1. Instale o ".NET SDK" (versão 8 ou mais nova) pelo site
+   https://dotnet.microsoft.com/download
+2. Confira se o mod já funciona no seu jogo.
+3. Feche o Among Us.
+4. Extraia a pasta do código em um lugar fácil, como a Área de Trabalho.
+5. Dê dois cliques em "criar_pacote.bat".
+   Se o seu jogo não está na pasta padrão da Steam, arraste a pasta
+   do Among Us em cima do "criar_pacote.bat".
+6. Espere aparecer "Pronto!".
+7. Envie para os amigos o arquivo
+   "AmongUsVeryBetter_para_amigos.zip".
+
+Quando o Among Us atualizar, faça estes passos de novo.
+
+=====================================================
+ PARTE 2 - COMO INSTALAR (para os amigos)
+=====================================================
+
+PASSO 1 - Abrir a pasta do jogo
+  Steam: Biblioteca > botão direito em Among Us >
+  Gerenciar > Explorar arquivos locais.
+  É a pasta onde está o "Among Us.exe".
+  Epic Games: é a pasta "AmongUs" onde o jogo foi instalado.
+
+PASSO 2 - Instalar o BepInEx (o carregador de mods)
+  Se a pasta já tem uma pasta "BepInEx" e outros mods
+  funcionando, pule para o PASSO 3.
+  1. Entre em https://builds.bepinex.dev/projects/bepinex_be
+  2. Procure o build 735.
+  3. Baixe "BepInEx Unity (IL2CPP) for Windows x64".
+  4. Abra o zip e copie TUDO que está dentro para a pasta do jogo.
+     O "winhttp.dll" tem que ficar ao lado do "Among Us.exe".
+
+PASSO 3 - Abrir o jogo uma vez
+  Precisa de internet. A primeira vez demora alguns minutos e
+  pode parecer travado. Espere chegar no menu principal e feche.
+
+PASSO 4 - Colocar o mod
+  1. No zip "AmongUsVeryBetter_para_amigos.zip", clique com o botão
+     direito > Propriedades. Se existir a caixa "Desbloquear",
+     marque e clique em OK. Só faça isso se o zip veio de alguém
+     em quem você confia.
+  2. Abra o zip.
+  3. Copie a pasta "BepInEx" para a pasta do jogo.
+  4. Se o Windows perguntar, aceite mesclar as pastas e substituir.
+
+  No final deve existir:
+     Among Us\BepInEx\plugins\AmongUsVeryBetter.dll
+     Among Us\BepInEx\VozHelper\VozHelper.exe
+
+PASSO 5 - Jogar
+  Abra o Among Us. No menu principal aparece o botão
+  "Personalizar". Na partida, aparece o botão do pincel.
+
+=====================================================
+ COMO USAR
+=====================================================
+- Personalizar / pincel: abre o menu do mod.
+- Roda de cores: clique ou arraste. As imagens dos botões mudam
+  quando você solta o mouse.
+- Cor original: volta às cores do jogo.
+- Visibilidade: esconde a interface de outros mods.
+- Chat: cor do fundo, balões e microfone.
+- Microfone: ative no menu, abra o chat e clique no ícone.
+  Ele usa o microfone padrão do Windows.
+
+=====================================================
+ PROBLEMAS
+=====================================================
+O botão não aparece:
+  Confira se a DLL está em BepInEx\plugins e se a versão do jogo
+  é a mesma de quem criou o pacote.
+
+O jogo não abre ou fecha sozinho:
+  Apague a pasta BepInEx\interop e abra o jogo de novo.
+
+O menu do outro mod sumiu:
+  Em Visibilidade, deixe "Desativado".
+
+O microfone não escreve:
+  Windows > Configurações > Privacidade > Microfone: permita
+  o acesso para aplicativos de área de trabalho.
+
+Para pedir ajuda, mande o arquivo BepInEx\LogOutput.log
+
+PARA REMOVER O MOD
+  Apague BepInEx\plugins\AmongUsVeryBetter.dll e a pasta
+  BepInEx\VozHelper.
+
+-----------------------------------------------------
+Este mod não é afiliado ao Among Us nem à Innersloth LLC, e o
+conteúdo não é endossado ou patrocinado por ela. Partes dos
+materiais aqui são propriedade da Innersloth LLC. © Innersloth LLC.

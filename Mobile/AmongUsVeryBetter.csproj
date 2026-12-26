@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>AmongUsVeryBetter</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <AmongUs Condition="'$(AmongUs)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Among Us</AmongUs>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- o VozHelper é um programa separado, com projeto próprio -->
+    <Compile Remove="VozHelper\**" />
+    <!-- arquivo que não faz parte desta versão -->
+    <Compile Remove="TextoBotoes.cs" />
+    <EmbeddedResource Include="imagens\*.png" LogicalName="%(Filename).png" />
+    <!-- DLLs da sua própria instalação do jogo: sempre da mesma versão -->
+    <Reference Include="$(AmongUs)\BepInEx\core\BepInEx.Core.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\core\BepInEx.Unity.IL2CPP.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\core\BepInEx.Unity.Common.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\core\0Harmony.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\core\Il2CppInterop.Runtime.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\Il2Cppmscorlib.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\Assembly-CSharp.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\Unity.TextMeshPro.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\UnityEngine.UI.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\UnityEngine.CoreModule.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\UnityEngine.InputLegacyModule.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\UnityEngine.ImageConversionModule.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\UnityEngine.Physics2DModule.dll" />
+    <Reference Include="$(AmongUs)\BepInEx\interop\UnityEngine.AudioModule.dll" />
+  </ItemGroup>
+</Project>

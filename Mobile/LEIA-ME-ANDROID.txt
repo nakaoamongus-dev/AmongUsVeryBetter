@@ -1,0 +1,20 @@
+﻿AmongUs Very Better - ANDROID (Starlight) - versão de teste
+
+GERAR O ARQUIVO (no PC)
+1. Dê dois cliques em "compilar_android.bat".
+2. O arquivo sai em: android\AmongUsVeryBetterAndroid.dll
+
+NO CELULAR
+O Starlight não tem uma pasta pública para colar mods por conta própria.
+É preciso pedir à equipe do "All Of Us: AU Mods" (criadora do Starlight)
+o teste ou a aprovação do mod, ou acesso ao teste de mods locais.
+Envie a eles a DLL e o código.
+
+IMPORTANTE
+- A versão do Among Us no celular precisa ser compatível com a do PC
+  usado para compilar (19.1s).
+- O microfone não funciona no celular.
+- Na aba Tudo, arraste o dedo para rolar.
+- Ainda não foi testado em celular.
+
+Este mod não é afiliado ao Among Us nem à Innersloth LLC.
