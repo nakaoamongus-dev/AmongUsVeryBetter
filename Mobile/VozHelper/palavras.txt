@@ -1,0 +1,69 @@
+# Palavras do Voice. Formato:  palavra certa = como ele costuma errar, outro erro
+# Nomes de jogadores vão em [nomes]. Salve e reabra o jogo.
+[nomes]
+CriCr = cri cr, cri cri, cri-cri, cricri, crí crí, kri kri, cricr
+Nakao = nakau, nacao, na cao, naka o, nakaô, nakal
+SayBeno = say beno, say bênu, sei beno, saibeno, sai beno, seibeno, say bino
+
+[funcoes]
+tripulante = tripulanti
+impostor = impostô, em postor
+engenheiro = engenhero
+cientista
+rastreador = rastriador
+detetive = dete tive
+detective
+juiz
+influenciador
+barulhento = barulhenta, barulento
+metamorfo = meta morfo, metamorfa, metamorfe
+espectro = espéctro, espequitro
+espetro
+víbora = vibora, víbra, vi bora
+fantasma
+anjo da guarda = anjo da guarde
+
+[cores]
+vermelho = vermeio, vermelio
+azul
+verde = verdi
+rosa
+rosado = rosadu
+cor-de-rosa = cor de rosa
+laranja = laranje
+amarelo = amarelu
+preto
+branco
+roxo = rocho, rouxo
+marrom = marron
+castanho
+ciano = siano, cyano
+lima
+verde-lima = verde lima
+verde-limão = verde limão
+bordô = bordeaux, bordou
+vinho
+carmim = carmin, carmesim
+banana
+cinza
+cinzento
+bege = beje
+coral = corau
+
+[jogo]
+sus = suss
+vent = venti, vente
+report
+sabotagem
+reunião
+reator = reactor
+navegação
+elétrica = eletrica
+admin = adimin
+MedBay = med bay, med bei, medbei
+O2 = ó dois
+Skeld = esqueld, skell
+MIRA HQ = mira agá quê
+Polus = pólus
+Airship = air ship, er ship
+Fungle = fângol, fangle
